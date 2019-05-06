@@ -1,5 +1,5 @@
 # Presentation Notes 5/3/2019
-* CSS layout looks very much like Cheryl's personal webpage. Please be more original. This will negatively impact your grade as a group if not resolved. The following article can be used for inspiration on layouts: [https://www.templatemonster.com/blog/9-essential-sport-web-design-features/](https://www.templatemonster.com/blog/9-essential-sport-web-design-features/)
+* CSS layout looks very much like Cheryl's personal webpage. Please be more original. This will negatively impact your grade as a group if not resolved. The following article can be used for inspiration on layouts: _[9 Things That Will Make Your Sports Website Look Awesome](https://www.templatemonster.com/blog/9-essential-sport-web-design-features/)_
 * Entire website should have consistent look and feel with a single CSS file for the layout. Exceptions/overrides can be made using in-line or embedded CSS.
 * Full navigation bar should be on every page to make navigation easier.
 

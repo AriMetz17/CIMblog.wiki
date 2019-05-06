@@ -6,20 +6,20 @@
 ***
 # Code Correction Suggestions 5/6/2019
 ## INDEX.HTML
-* **Line 15:** Change "Lan" to "Ian"
+* **Line 15:** Change `Lan` to `Ian`
 ## SKATEBOARDING.HTML
-* **Line 4:** Change href="swimming.css" to href="totalstyle.css"
-* **Line 9:** Change "CIM.html" to "index.html"
+* **Line 4:** Change `href="swimming.css"` to `href="totalstyle.css"`
+* **Line 9:** Change `CIM.html` to `index.html`
 * **Line 37:** You can use inline CSS for height/width to resize image, or create this rule in your CSS file. <img class="image1" was used on the swimming page to achieve this.
 ## BASKETBALL.HTML
-* **Line 3:** Change href="swimming.css" to href="totalstyle.css"
-* **Line 8:** Change "CIM.html" to "index.html"
+* **Line 3:** Change `href="swimming.css"` to `href="totalstyle.css"`
+* **Line 8:** Change `CIM.html` to `index.html`
 * **Line 37:** You can use inline CSS for height/width to resize image, or create this rule in your CSS file. "<img class="image1"..." was used on the swimming page to achieve this.
 ## BASKETBALLSHOP.HTML
-* **Line 3:** Change href="swimming.css" to href="totalstyle.css"
+* **Line 3:** Change `href="swimming.css"` to `href="totalstyle.css"`
 ## SWIMMING.HTML
-* **Line 4:** Change href="swimming.css" to href="totalstyle.css"
-* **Line 9:** Change "CIM.html" to "index.html"
+* **Line 4:** Change `href="swimming.css"` to `href="totalstyle.css"`
+* **Line 9:** Change `CIM.html` to `index.html`
 ## CSS
 * As mentioned above, please choose to have a single CSS file for consistency. This should help to resolve the issues with your navigation menus.
 
